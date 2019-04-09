@@ -31,3 +31,8 @@ Set the currency (BTC), target amount and start date.
 
 Skip past perks and check the box to make it publicly visible. Unselect sounds and background animations:
 ![checkboxes](https://i.imgur.com/oEs9jPq.png)
+
+Saves Settings at the bottom of the page and then View App:
+![sample bounty page](https://i.imgur.com/s7erqwt.png)
+
+Test the wiki link, and perhaps test the bounty by sending a tiny contribution. You should see the BTC show up in your wallet (unconfirmed) almost immediately.
