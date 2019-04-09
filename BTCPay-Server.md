@@ -21,3 +21,7 @@ I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/app
 ## Can I use the same wallet?
 
 Yes you can use the same wallet associated with a store to contribute to a bounty in that store, but be aware that since the source and destination wallet are the same only the transaction fee will show up in your wallet history. I found this a bit confusing initially. 
+
+## What if the target for a bounty is not met?
+
+Unlike some crowdfunding platforms the payment for contributions goes through immediately. Unless I'm missing something it seems that refunds have to be done manually. The invoice details page for each contribution has a link to the transaction and a refund email address provided by the contributor. Presumably we could refund the contribution back to the originating address and email the user. I don't think the provided email address is validated in any way so that is more of a courtesy.
