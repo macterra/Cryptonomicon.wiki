@@ -14,5 +14,8 @@ To [create a new store](https://docs.btcpayserver.org/btcpay-basics/gettingstart
 
 To activate a store you have to [connect a wallet](https://docs.btcpayserver.org/btcpay-basics/gettingstarted#connecting-btcpay-store-to-your-wallet). I didn't have any luck connecting my ledger nano but it was easy to connect my electrum wallet just by pasting in the master public key into the form. Once a store is activated you can create pay buttons, invoices, payment requests, and apps such as a crowdfund.
 
+## How to create a bounty?
 
+I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/apps#crowdfunding-app) for bounties. 
 
+![create crowdfund app](https://i.imgur.com/aIdEUtz.png)
