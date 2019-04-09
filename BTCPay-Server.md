@@ -16,6 +16,17 @@ To activate a store you have to [connect a wallet](https://docs.btcpayserver.org
 
 ## How to create a bounty?
 
-I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/apps#crowdfunding-app) for bounties. 
+I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/apps#crowdfunding-app) for bounties. Go to the A
 
 ![create crowdfund app](https://i.imgur.com/aIdEUtz.png)
+
+Set the name to be the bounty ID (same as wiki page title), and set the tagline to be the bounty summary description:
+![configure app](https://i.imgur.com/e4ajOce.png)
+
+Add a link the the bounty page on the wiki:
+![link wiki](https://i.imgur.com/QqQLY20.png)
+
+Set the currency (BTC), target amount and start date.
+![set amount](https://i.imgur.com/Qbxagbm.png)
+
+Skip past perks and check the box to make it publicly visible. Unselect sounds and background animations:
