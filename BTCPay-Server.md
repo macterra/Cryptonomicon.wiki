@@ -30,3 +30,4 @@ Set the currency (BTC), target amount and start date.
 ![set amount](https://i.imgur.com/Qbxagbm.png)
 
 Skip past perks and check the box to make it publicly visible. Unselect sounds and background animations:
+![checkboxes](https://i.imgur.com/oEs9jPq.png)
