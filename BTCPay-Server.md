@@ -16,7 +16,7 @@ To activate a store you have to [connect a wallet](https://docs.btcpayserver.org
 
 ## How to create a bounty?
 
-I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/apps#crowdfunding-app) for bounties. Follow these steps to create a [[New Bounty]].
+I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/apps#crowdfunding-app) for bounties. Follow these steps to [[create a bounty]].
 
 ## Can I use the same wallet?
 
@@ -25,3 +25,7 @@ Yes you can use the same wallet associated with a store to contribute to a bount
 ## What if the target for a bounty is not met?
 
 Unlike some crowdfunding platforms the payment for contributions goes through immediately. Unless I'm missing something it seems that refunds have to be done manually. The invoice details page for each contribution has a link to the transaction and a refund email address provided by the contributor. Presumably we could refund the contribution back to the originating address and email the user. I don't think the provided email address is validated in any way so that is more of a courtesy.
+
+## How to collect a bounty
+
+Once the Gatekeeper closes the issue associated with the bounty as complete, I recommend using a payment request to [[collect a bounty]].
