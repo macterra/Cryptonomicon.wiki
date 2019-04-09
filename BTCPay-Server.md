@@ -17,3 +17,7 @@ To activate a store you have to [connect a wallet](https://docs.btcpayserver.org
 ## How to create a bounty?
 
 I recommend using the [crowdfund app](https://docs.btcpayserver.org/features/apps#crowdfunding-app) for bounties. Follow these steps to create a [[New Bounty]].
+
+## Can I use the same wallet?
+
+Yes you can use the same wallet associated with a store to contribute to a bounty in that store, but be aware that since the source and destination wallet are the same only the transaction fee will show up in your wallet history. I found this a bit confusing initially. 
