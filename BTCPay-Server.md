@@ -6,3 +6,13 @@ Currently you can reach it at https://btcpay552438.lndyn.com which is hosted at 
 
 (I recommend pointing btcpay.cryptotech.guru to that address using a CNAME record.)
 
+## How to set up a new Store?
+
+An account can create any number of stores. All payments to a store go directly to the associated wallet. BTCPay Server stores only the wallet's master public key which it uses to generate a unique address for each payment. 
+
+To [create a new store](https://docs.btcpayserver.org/btcpay-basics/gettingstarted#creating-btcpay-store) you just have to provide a name. Create separate stores only if you want payments to go to separate wallets or if you want to keep invoices separate.
+
+To activate a store you have to [connect a wallet](https://docs.btcpayserver.org/btcpay-basics/gettingstarted#connecting-btcpay-store-to-your-wallet). I didn't have any luck connecting my ledger nano but it was easy to connect my electrum wallet just by pasting in the master public key into the form. Once a store is activated you can create pay buttons, invoices, payment requests, and apps such as a crowdfund.
+
+
+
