@@ -28,4 +28,4 @@ Unlike some crowdfunding platforms the payment for contributions goes through im
 
 ## How to collect a bounty
 
-Once the Gatekeeper closes the issue associated with the bounty as complete, I recommend using a payment request to [[collect a bounty]].
+Once the Gatekeeper closes the issue associated with the bounty as complete, I recommend using a [payment request](https://docs.btcpayserver.org/features/paymentrequests) to [[collect a bounty]].
