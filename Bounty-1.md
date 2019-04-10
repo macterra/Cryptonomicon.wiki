@@ -27,6 +27,7 @@ We will assist the Treasurer in:
 * troubleshooting the instructions for [[Create A Bounty]]
 * paying half the bounty (we will pay the other half)
 * paying the bounty to the Keymaster 
+We will address any issues raised by the Gatekeeper.
 
 ## Bounty (Treasurer)
 
