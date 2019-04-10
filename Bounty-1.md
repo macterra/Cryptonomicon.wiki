@@ -22,6 +22,12 @@ The goal is to test the instructions in the wiki:
 | ---- | --------------- | ------------ |
 | XS   | 1/2             | 0.002 (~USD10)|
 
+We will assist the Treasurer in:
+* setting up a new store in the [[BTCPay Server]]
+* troubleshooting the instructions for [[Create A Bounty]]
+* paying half the bounty (we will pay the other half)
+* paying the bounty to the Keymaster 
+
 ## Bounty (Treasurer)
 
 * Address: (private)
@@ -29,4 +35,3 @@ The goal is to test the instructions in the wiki:
 * Status: WIP
 
 ## Deliverables (Keymaster)
-
