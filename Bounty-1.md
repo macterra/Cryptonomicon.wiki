@@ -13,8 +13,9 @@
 ## Requirements (Gatekeeper)
 
 The goal is to test the instructions in the wiki:
-1. [[Create A Bounty]]
-1. [[Collect A Bounty]]
+1. Set up a store
+1. Create a bounty
+1. Collect a bounty
 
 ## Estimate (Keymaster)
 
@@ -37,3 +38,7 @@ We will address any issues raised by the Gatekeeper.
 * Status: Ready for Work
 
 ## Deliverables (Keymaster)
+
+We created a FAQ for [[BTCPay Server]] with instructions for:
+1. [[Create A Bounty]]
+1. [[Collect A Bounty]]
