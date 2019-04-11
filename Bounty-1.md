@@ -32,7 +32,7 @@ We will address any issues raised by the Gatekeeper.
 
 ## Bounty (Treasurer)
 
-* Address: (private)
+* Address: https://btcpay552438.lndyn.com/apps/YsGTn1P2NwaQGCFmv51CXUg5giZ/crowdfund
 * Currency Network: BTC
 * Status: WIP
 
