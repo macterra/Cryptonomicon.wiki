@@ -8,7 +8,7 @@ The rules can be found in two places, the [web site](https://cryptotechguru.gith
 
 ## How is the game played?
 
-Cryptonomicon is a special kind of game based on [Nomic](https://en.wikipedia.org/wiki/Nomic) where the rules of the game evolve.
+Cryptonomicon is a special kind of game based on [Nomic](https://en.wikipedia.org/wiki/Nomic) where the rules of the game evolve. Generally players make moves by interacting with github: opening issues, editing the wiki, proposing changes through pull requests, etc.
 
 ## What is the origin of the name?
 
